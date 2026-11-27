@@ -15,8 +15,8 @@ else:
 
 #3-tapsirma
 price = int(input("Mahsulot narxini kiriting: "))
-print(f"Chegrma: {price} so'm")
-if price > 50_000:
+if price > 500_000:
+    print(f"Chegrma: {int(price / 100)} so'm")
     print(f"Umumiy narx: {int(price * 0.90)} so'm")
 else:
     print(f"Umumiy narx: {price} som")
@@ -161,7 +161,7 @@ grades = [
 
 for i in range(len(grades)):
     for a in range(len(grades[i])):
-        grades[0[0] = 4
+        grades[0][0] = 4
         grades[1][1] = 4
         grades[1][2] = 4
         grades[2][1] = 3
