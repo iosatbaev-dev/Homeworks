@@ -1,8 +1,5 @@
 #1-rapsirma
 
-from operator import le
-
-
 age = int(input("Jasin neshede?: "))
 if age >= 18:
     print("Siz erjetkensiz")
@@ -114,7 +111,6 @@ for number in numbers:
 # 11-tapsirma
 
 numbers = [2, 5, 8, 11, 14, 17]
-new_numbers = []
 
 for i in range(len(numbers)):
     if numbers[i] <= 10:
